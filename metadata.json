@@ -1,0 +1,7 @@
+{
+  "name": "Alygent Outreach Voice Bot Architect",
+  "description": "A high-end dashboard to generate and preview the training prompt for the Alygent Outreach Voice Bot, featuring a unique, modern floating interface and Gemini Live integration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
